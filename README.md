@@ -19,6 +19,14 @@ To run this code locally, you need Python installed along with the following lib
    - Your total investment amount (`500000`)
    - The start and end dates for the historical data timeframe
 
+## Sample Execution Data
+The CSV files and charts currently uploaded in this repository represent a sample run of the optimization algorithm using the following user inputs:
+* **Selected Assets:** Reliance (RELIANCE.NS), HDFC Bank (HDFCBANK.NS), TCS (TCS.NS), Hindustan Unilever (HINDUNILVR.NS), Infosys (INFY.NS)
+* **Investment Amount:** ₹5,00,000
+* **Timeframe:** 2019-01-01 to 2024-01-01
+
+You can reproduce these exact files by running the script and entering these parameters when prompted.
+
 ## Outputs generated
 Once the script finishes executing, it will automatically generate and save the following files to your directory:
 
