@@ -176,8 +176,10 @@ portfolio_summary = pd.DataFrame({
 
 portfolio_summary.to_csv("portfolio_summary.csv", index=False)
 
-
-
+print("--- DEBUG DATA ---")
+print("Expected Returns:\n", expected_yearly_return)
+print("Risks:\n", yearly_risk)
+print("------------------")
 
 # --- CHART 1: Bar Chart of Risk vs. Return ---
 plt.figure(figsize=(10, 6))
